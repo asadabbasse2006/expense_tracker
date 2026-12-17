@@ -1,0 +1,38 @@
+
+[
+  {
+    "description": "Weekly groceries",
+    "amount": 2500,
+    "category": "Food",
+    "expense_date": "2026-12-01",
+    "expected_valid": true
+  },
+  {
+    "description": "Monthly electricity",
+    "amount": 5000,
+    "category": "Bills",
+    "expense_date": "2026-12-05",
+    "expected_valid": true
+  },
+  {
+    "description": "",
+    "amount": 100,
+    "category": "Food",
+    "expense_date": "2026-12-10",
+    "expected_valid": false
+  },
+  {
+    "description": "Invalid expense",
+    "amount": -500,
+    "category": "Food",
+    "expense_date": "2026-12-10",
+    "expected_valid": false
+  },
+  {
+    "description": "Unknown category",
+    "amount": 200,
+    "category": "Unknown",
+    "expense_date": "2026-12-10",
+    "expected_valid": false
+  }
+]
